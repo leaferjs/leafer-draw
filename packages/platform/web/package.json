@@ -1,6 +1,6 @@
 {
   "name": "@leafer-draw/web",
-  "version": "2.3.6",
+  "version": "2.4.0",
   "private": true,
   "description": "@leafer-draw/web",
   "author": "Chao (Leafer) Wan",
@@ -20,11 +20,11 @@
     "leaferjs"
   ],
   "dependencies": {
-    "@leafer/web-core": "2.3.6",
-    "@leafer-draw/partner": "2.3.6",
-    "@leafer-ui/draw": "2.3.6",
-    "@leafer-ui/partner": "2.3.6",
-    "@leafer-ui/interface": "2.3.6",
-    "@leafer-in/interface": "2.3.6"
+    "@leafer/web-core": "2.4.0",
+    "@leafer-draw/partner": "2.4.0",
+    "@leafer-ui/draw": "2.4.0",
+    "@leafer-ui/partner": "2.4.0",
+    "@leafer-ui/interface": "2.4.0",
+    "@leafer-in/interface": "2.4.0"
   }
 }

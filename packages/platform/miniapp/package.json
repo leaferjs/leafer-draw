@@ -1,6 +1,6 @@
 {
   "name": "@leafer-draw/miniapp",
-  "version": "2.3.6",
+  "version": "2.4.0",
   "description": "@leafer-draw/miniapp",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",
@@ -29,13 +29,13 @@
     "leaferjs"
   ],
   "dependencies": {
-    "@leafer-ui/draw": "2.3.6",
-    "@leafer-ui/interface": "2.3.6",
-    "@leafer-in/interface": "2.3.6"
+    "@leafer-ui/draw": "2.4.0",
+    "@leafer-ui/interface": "2.4.0",
+    "@leafer-in/interface": "2.4.0"
   },
   "_dependencies": {
-    "@leafer/miniapp-core": "2.3.6",
-    "@leafer-draw/partner": "2.3.6",
-    "@leafer-ui/partner": "2.3.6"
+    "@leafer/miniapp-core": "2.4.0",
+    "@leafer-draw/partner": "2.4.0",
+    "@leafer-ui/partner": "2.4.0"
   }
 }
