@@ -1,6 +1,7 @@
 {
   "name": "@leafer-draw/partner",
   "version": "2.3.6",
+  "private": true,
   "description": "@leafer-draw/partner",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",
